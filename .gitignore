@@ -1,0 +1,37 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test
+*.test
+*.out
+
+# Go
+go.work
+go.work.sum
+
+# Env files
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp
+/tmp/
+
+# SQLite (auth_service fallback)
+auth_service/auth.db
+auth_service/auth.db-journal
+
+# Built binaries (from api_gateway)
+api_gateway/nocloud_gateway
